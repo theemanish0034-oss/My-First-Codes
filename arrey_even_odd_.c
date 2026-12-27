@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main()
+{
+  int arr[6] = {12, 7, 9, 20, 33, 40};
+  int i, even = 0, odd = 0;
+
+  for (i = 0; i < 6; i++)
+  {
+    if (arr[i] % 2 == 0)
+    {
+      even++;
+    }
+    else
+    {
+      odd++;
+    }
+  }
+
+  printf("%d\n", even);
+  printf("%d\n", odd);
+
+  return 0;
+}

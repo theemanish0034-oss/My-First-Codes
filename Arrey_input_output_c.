@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main()
+{
+  int arr[5], i;
+
+  // 1. पहला लूप: यूज़र से 5 नंबर लेकर भरने के लिए
+  printf("Enter 5 numbers:\n");
+  for (i = 0; i < 5; i++)
+  {
+    scanf("%d", &arr[i]);
+  }
+
+  // 2. दूसरा लूप: उन्हीं 5 नंबरों को प्रिंट करने के लिए
+  printf("Numbers are:\n");
+  for (i = 0; i < 5; i++)
+  {
+    printf("%d\n", arr[i]);
+  }
+
+  return 0;
+}

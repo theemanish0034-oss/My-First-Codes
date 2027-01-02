@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int marks[3] = {80, 85, 90};
+
+void totalMarks()
+{
+  int i, sum = 0;
+  for (i = 0; i < 3; i++)
+  {
+    sum = sum + marks[i];
+  }
+  printf("Total Marks = %d\n", sum);
+}
+
+int main()
+{
+  totalMarks();
+  return 0;
+}
